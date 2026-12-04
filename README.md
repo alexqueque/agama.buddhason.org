@@ -1,7 +1,7 @@
-# [agama.buddhason.org](https://agama.buddhason.org/index.htm)
+# [莊春江讀經站](https://agama.buddhason.org/index.htm)
 
 #### 介绍
-汉译阿含经对照站点存档 ([agama.buddhason.org](https://agama.buddhason.org/index.htm))
+莊春江讀經站 站点存档 ([agama.buddhason.org](https://agama.buddhason.org/index.htm))
 
 
 理念使命服務
