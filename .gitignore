@@ -1,0 +1,11 @@
+
+# 系统垃圾文件
+Thumbs.db
+ehthumbs.db
+*.db
+desktop.ini
+.DS_Store
+._*
+$RECYCLE.BIN/
+*.tmp
+*.bak
