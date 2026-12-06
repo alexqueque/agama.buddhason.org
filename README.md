@@ -3,6 +3,14 @@
 #### 介绍
 莊春江讀經站 站点存档 ([agama.buddhason.org](https://agama.buddhason.org/index.htm))
 
+#### 在线访问（GitHub Pages 镜像）
+
+<https://alexqueque.github.io/agama.buddhason.org/>
+
+- 静态托管，无需构建：仓库根目录即站点根目录（`.nojekyll` 已关闭 Jekyll 处理）。
+- 各分卷目录补建了 `index.html`（原站只有 `index.htm`），使 `/<卷>/` 这类目录地址也能直接打开。
+- 站点为纯静态 HTML + 相对链接，可直接 fork 后自行开启 Pages。
+
 
 理念使命服務
 阿含經南北傳對讀	摘記	日常的省察
